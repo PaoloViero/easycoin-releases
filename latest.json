@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjdrRDVNYU9YRFA4cGFzOVhxdmlTV1Jra21UclJmc2FxY3Q0VDNtdXlybkdkaklnSlpQdUdGR25ERFcyUFRYWUEvdnRHdXVhdTVxdkIrSjBJOXh0VFZYTmJIMnJPZlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzYxMjYyCWZpbGU6RWFzeUNvaW5fMi41LjVfeDY0LXNldHVwLmV4ZQovaWp0T2lqaDJadEFYT3I3UnNPTXA2QmpZZHNDTlRGKzl2OXVjS2NkLzcvbEFnWW5pT2I3NkJSdyt0T0xVdUdERFp3aDh2ZnYxL0p2OGYweElnVk9CQT09Cg==",
-                                             "url":  "https://github.com/PaoloViero/easycoin-releases/releases/download/v2.5.5/EasyCoin_2.5.5_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjdrRDVNYU9YRE9KSmZOTFZOZGpNeEVSOUtTbi9DeXMwL05ENnBXT1ZQWklzejFwWnFwQklVa05zS1NLM0dwM293ODBDbG4xenJJazNKQml6cURTUy9OU3BWUjhobGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE3MjAzCWZpbGU6RWFzeUNvaW5fMi41LjZfeDY0LXNldHVwLmV4ZQppUnNqc3o5eGRHMjlkTEprVHp3eXVWcitHc1cwZDdObTVWaWM0UlF5cUZuTHZWRkFnYzc2QURFWUJOVGVYRmJpdjluNDdPV2x4YWNLelBvZTk2MHZCUT09Cg==",
+                                             "url":  "https://github.com/PaoloViero/easycoin-releases/releases/download/v2.5.6/EasyCoin_2.5.6_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-11-15T16:48:06Z",
-    "version":  "2.5.5",
+    "pub_date":  "2026-12-05T07:55:22Z",
+    "version":  "2.5.6",
     "notes":  "Vedi il file EasyCoin - Changelog.txt sul Desktop."
 }
